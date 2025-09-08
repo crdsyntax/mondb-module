@@ -34,7 +34,7 @@ folders.forEach((folder) => {
   }
 });
 
-execSync(`npx nest g module ${kebabName}`, { stdio: "inherit" });
+execSync(`npx --yes @nestjs/cli g module ${kebabName}`, { stdio: "inherit" });
 
 const schemaFile = path.join(moduleDir, "schemas", `${kebabName}.schema.ts`);
 fs.writeFileSync(
