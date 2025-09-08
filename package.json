@@ -1,7 +1,7 @@
 {
   "name": "mondb-module",
   "private": false,
-  "version": "1.0.0",
+  "version": "1.1.0",
   "bin": {
     "generate-event": "./bin/generate-module.js"
   },
